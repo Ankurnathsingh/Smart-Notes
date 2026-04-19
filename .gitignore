@@ -1,0 +1,26 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+.env_dir/
+
+
+# SQLite Database
+*.db
+*.sqlite
+*.sqlite3
+notes.db
+
+# Generated Audio Files
+static/audio/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
